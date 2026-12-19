@@ -12,10 +12,19 @@ Windows may warn that the app is from an unknown publisher, because the exe is n
 
 1. Open Roblox and join Fisch, on a 1920 × 1080 screen.
 2. Start Fisch Autofish.
-3. Press **F6** in the game, or click **Start**. The Start button waits 3 s so you can click back into Roblox.
-4. Press **F8** or click **Stop** to stop.
+3. Press the start key (**F6** at first) in the game, or click **Start**. The Start button waits 3 s so you can click back into Roblox.
+4. Press the stop key (**F8** at first) or click **Stop** to stop.
 
 The window shows the status, the run time and the fish caught in this run. Only one window can be open at a time.
+
+## Change the keys
+
+On many laptops F6 and F8 change the volume or brightness unless you hold **Fn**, so nothing happens. Pick other keys:
+
+1. Click **Start key** or **Stop key** in the window.
+2. Press the key you want, for example Page Up or P. Esc cancels.
+
+The keys are saved and used next time too. Keys the macro presses itself (Space, E, 1, the arrow Right) can't be picked, and Start and Stop can't share a key.
 
 ## Where the macro is kept
 
