@@ -4,15 +4,19 @@ A small Windows window that starts and stops an autofish macro for the Roblox ga
 
 ## Download
 
-Get **Fisch-Autofish.exe** from the [latest release](../../releases/latest). There is nothing to install; double-click it to start.
+Get **Fisch-Autofish.exe** from the [latest release](../../releases/latest). There is nothing to install, and it works on any Windows PC: the macro is inside the exe.
+
+Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
 ## Use
 
-- **Start:** F6 or the Start button. The button waits 3 s so you can click into Roblox; F6 starts at once.
-- **Stop:** F8 or the Stop button.
-- The window shows the status, the run time and the fish caught in this run. Only one window can be open at a time.
+1. Open Roblox and join Fisch, on a 1920 × 1080 screen.
+2. Start Fisch Autofish.
+3. Press **F6** in the game, or click **Start**. The Start button waits 3 s so you can click back into Roblox.
+4. Press **F8** or click **Stop** to stop.
 
-## Needs
+The window shows the status, the run time and the fish caught in this run. Only one window can be open at a time.
 
-- Windows, with Roblox in front on a 1920 × 1080 screen.
-- The Fisch macro in `%APPDATA%\MacroSight\macros\m_dfd236`. Without it the window says the macro couldn't be opened.
+## Where the macro is kept
+
+On first start the exe copies its macro to `%APPDATA%\MacroSight\macros\m_dfd236`. If a macro is already there, it is used as it is and never overwritten. The copy in the exe has no Discord messages.
