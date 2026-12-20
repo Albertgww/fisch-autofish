@@ -10,12 +10,20 @@ Windows may warn that the app is from an unknown publisher, because the exe is n
 
 ## Use
 
-1. Open Roblox and join Fisch, on a 1920 × 1080 screen.
+1. Open Roblox and join Fisch. Any screen size works, for example 1920 × 1080 or 2560 × 1440. Roblox can be full screen (F11) or in a window, on any monitor.
 2. Start Fisch Autofish.
 3. Press the start key (**F6** at first) in the game, or click **Start**. The Start button waits 3 s so you can click back into Roblox.
 4. Press the stop key (**F8** at first) or click **Stop** to stop.
 
 The window shows the status, the run time and the fish caught in this run. Only one window can be open at a time.
+
+## Screen size
+
+The macro was made on a 1920 × 1080 screen. On each start the app finds the Roblox window and fits the macro to its size and place. The status then shows what it found, for example **Running (Roblox 2560×1440, ×1.33)**.
+
+If the status says **No "Roblox" window found**, Roblox was minimised or closed when the run started. Open the game, then start again.
+
+On a screen of another size the first few fish can take a moment longer, while the app works out how big Fisch draws its buttons there.
 
 ## Change the keys
 
