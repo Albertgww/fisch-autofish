@@ -36,4 +36,4 @@ The keys are saved and used next time too. Keys the macro presses itself (Space,
 
 ## Where the macro is kept
 
-On first start the exe copies its macro to `%APPDATA%\MacroSight\macros\m_dfd236`. If a macro is already there, it is used as it is and never overwritten. The copy in the exe has no Discord messages.
+On first start the exe copies its macro to `%APPDATA%\MacroSight\macros\m_dfd236`. A copy that an older version of the exe put there, and that was never changed, is replaced with the new one. Any other macro there is used as it is and never overwritten. The copy in the exe has no Discord messages.
