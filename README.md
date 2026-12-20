@@ -32,7 +32,7 @@ On many laptops F6 and F8 change the volume or brightness unless you hold **Fn**
 1. Click **Start key** or **Stop key** in the window.
 2. Press the key you want, for example Page Up or P. Esc cancels.
 
-The keys are saved and used next time too. Keys the macro presses itself (Space, E, 1, the arrow Right) can't be picked, and Start and Stop can't share a key.
+The keys are saved and used next time too. Keys the macro presses itself (Space, E, the arrow Right) can't be picked, and Start and Stop can't share a key.
 
 ## Where the macro is kept
 
