@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish, all with Rod Of The Depths. The changes in 3.1 have only been tested against a simulated game. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, and version 3.1 caught 3 of 3 with the Flimsy Rod. The changes in 3.2 have been checked on pictures of the real game and in a simulated one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -40,7 +40,8 @@ The macro lets go of everything when you pause, close it, or click on another wi
 
 ## Away for hours
 
-- **It looks at the screen to find out what is going on.** If nothing happens after a cast, it takes the rod out again and goes on. Settings, **Place in the hotbar** must be the number of your rod.
+- **It looks at the screen to find out what is going on.** It reads the hotbar, finds the rod you have chosen by its name, takes it out and sees whether it is in the hand. If nothing happens after a cast, it takes the rod out again and goes on. If the names cannot be read, **Place in the hotbar** in Settings counts.
+- **It reads the word SHAKE** before it clicks, so that it does not click on the hotbar or other texts. This uses the text recognition that Windows has built in, without the internet.
 - **Perfect casts:** it watches the power bar and lets go at the top. It finds the bar from most camera positions. If the camera hides it, it uses a fixed time.
 - **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended.
 - If Roblox loses the connection, the macro stops and tells you so. It does not join the game again.
@@ -56,7 +57,7 @@ It is made for any window size, full screen or in a window, on any monitor.
 
 ## Rods
 
-The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 291 rods. Only Rod Of The Depths has been tested in the real game so far.
+The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 293 rods. Only Rod Of The Depths and the Flimsy Rod have been tested in the real game so far.
 
 These rods have rules of their own, and the macro plays them. That was built from published descriptions, so it may fail in the real game:
 
@@ -66,9 +67,10 @@ These rods have rules of their own, and the macro plays them. That was built fro
 | Dreambreaker | Turns its controls around from 40 % progress on |
 | Requiem | Presses and lets go on a steady beat while the fish is on the bar |
 | Record Breaker | Presses the special action key when the marker is on the coloured part |
-| Verdant Oath | Keeps the fish on the green part of the bar |
+| Verdant Oath | Keeps the fish on the green part of the bar. Often fails with the hardest fish |
+| Remembrance | Keeps the light fish on the bar and the dark one off it (only the Living mode) |
 
-**Not supported yet:** Bellona's Waraxe, Lullaby, Remembrance, Silly Fun Happy Rod and Tranquility Rod.
+**Not supported yet:** Bellona's Waraxe, Lullaby, Silly Fun Happy Rod and Tranquility Rod.
 
 ## If something goes wrong
 
