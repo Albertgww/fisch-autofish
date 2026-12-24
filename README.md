@@ -1,10 +1,10 @@
 # Fisch Autofish
 
-A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses SHAKE, plays the reel and casts again.
+A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses SHAKE, plays the reel and casts again. It is made to run for hours.
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Version 2.0 is completely new, and it has only been tested against a simulated game so far, not in the real Fisch.** If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Version 3 has only been tested against a simulated game so far, not in the real Fisch.** If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -14,50 +14,59 @@ Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
+**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once.
+
 ## Use
 
 1. Open Fisch, hold your rod and stand by the water.
-2. Start Fisch Autofish and pick your rod. If it is not in the list, pick **Other rod**.
+2. Start Fisch Autofish and pick your rod. You can search for it by name, and every rod has a picture. If it is not in the list, pick **Other rod**.
 3. Click on the Roblox window and press **F6**.
+
+The window then makes itself small. A box on the screen shows the state, the run time and how many fish were caught.
 
 | Key | What it does |
 |---|---|
 | **F6** | Start or pause |
-| **F7** | Show or hide the overlay |
+| **F7** | Change the drawings over the reel |
 | **F8** | Stop and close |
 
-On many laptops you must hold **Fn** for these keys. You can also click **Start** in the window and then click on Roblox.
+You can change these keys in **Settings**. On many laptops you must hold **Fn** for them.
 
 The macro lets go of the mouse when you pause, close it, or click on another window.
 
-**A safe first try:** open **Settings**, tick **Only watch, press nothing**, press F6 and fish by hand. The red box should follow the bar and the pink line the fish.
+**A safe first try:** open **Settings**, turn on **Only watch, press nothing**, press F6 and fish by hand. The red box should follow the bar and the pink line the fish.
+
+## Away for hours
+
+- **It looks at the screen to find out what is going on.** If nothing happens after a cast, it takes the rod out again and goes on. Settings, **Place in the hotbar** must be the number of your rod.
+- **Perfect casts:** it watches the power bar and lets go at the top. It finds the bar from most camera positions. If the camera hides it, it uses a fixed time.
+- **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended.
+- If Roblox loses the connection, the macro stops and tells you so. It does not join the game again.
 
 ## Tips
 
-- Point the camera at something dark and plain, and keep it still. White sky, snow and lightning are the hardest.
 - Turn off **Higher Brightness** and **Higher Saturation** in the settings of Fisch.
 - Use low graphics. A steady 60 FPS or more matters more than a nice picture.
+- White sky, snow and lightning behind the reel are the hardest to read. Something dark and plain is the easiest.
 - Do not cover the reel with other windows, and do not move the mouse while it fishes.
 
-## Screen size
-
 It is made for any window size, full screen or in a window, on any monitor.
-
-## The overlay
-
-It draws over the game what the macro looks at. Clicks go through it.
-
-- **Yellow or green box:** where it watches for the reel. Green means the reel was found.
-- **Blue frame:** where it looks for SHAKE. The pink ring is the button it found.
-- **Dashed box:** where it looks for the power bar while casting.
-- **During a reel:** a live copy of the reel with the bar in red and the fish in pink, and below it the plan for the next half second.
-- **The list on the right:** what every technique measures at that moment.
 
 ## Rods
 
 The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 291 rods. None of them has been tested in the real game yet.
 
-These seven have their own rules and are **not supported yet**: Bellona's Waraxe, Dreambreaker, Lullaby, Remembrance, Silly Fun Happy Rod, Tranquility Rod and Verdant Oath.
+These rods have rules of their own, and the macro plays them. That was built from published descriptions, so it may fail in the real game:
+
+| Rod | What the macro does |
+|---|---|
+| Pinion's Aria | Puts the bar under every falling note |
+| Dreambreaker | Turns its controls around from 40 % progress on |
+| Requiem | Presses and lets go on a steady beat while the fish is on the bar |
+| Record Breaker | Presses the special action key when the marker is on the coloured part |
+| Verdant Oath | Keeps the fish on the green part of the bar |
+
+**Not supported yet:** Bellona's Waraxe, Lullaby, Remembrance, Silly Fun Happy Rod and Tranquility Rod.
 
 ## If something goes wrong
 
@@ -65,8 +74,12 @@ These seven have their own rules and are **not supported yet**: Bellona's Waraxe
 |---|---|
 | "Roblox window not found" | Open Roblox. It must be the normal Roblox player. |
 | "Click on the Roblox window" | Click on the game once. |
-| "No cast seen three times" | Hold the rod in your hand, stand by water, press F6. |
-| It does not press SHAKE | Settings, Shake: try **Mouse click** or **Keyboard (UI navigation)**. |
-| The picture stays black | Settings: tick **Slow screen capture**. |
+| It does not cast | Hold the rod in your hand, stand by water, press F6. |
+| It does not press SHAKE | Settings, **How to press SHAKE**: try the other choices. |
+| The picture stays black | Settings, More settings: turn on **Slow screen capture**. |
 
-Settings and the log are in `%LOCALAPPDATA%\FischAutofish`. Nothing is sent over the internet.
+Settings and the log are in `%LOCALAPPDATA%\FischAutofish`. The app only uses the internet to look for a new version here on GitHub (you can turn that off) and for your own Discord webhook, if you give it one.
+
+## Credits
+
+Rod pictures: [Fischipedia](https://fischipedia.org), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Font: Rubik, SIL Open Font License 1.1.
