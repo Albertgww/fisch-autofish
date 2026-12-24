@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Version 3 has only been tested against a simulated game so far, not in the real Fisch.** If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish, all with Rod Of The Depths. The changes in 3.1 have only been tested against a simulated game. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -32,7 +32,9 @@ The window then makes itself small. A box on the screen shows the state, the run
 
 You can change these keys in **Settings**. On many laptops you must hold **Fn** for them.
 
-The macro lets go of the mouse when you pause, close it, or click on another window.
+The macro casts with the mouse and holds the bar in the reel with **Space**. If the game does not react to Space, it goes on with the mouse. You can also pick the mouse yourself: **Settings**, **Hold the bar with**.
+
+The macro lets go of everything when you pause, close it, or click on another window.
 
 **A safe first try:** open **Settings**, turn on **Only watch, press nothing**, press F6 and fish by hand. The red box should follow the bar and the pink line the fish.
 
@@ -54,7 +56,7 @@ It is made for any window size, full screen or in a window, on any monitor.
 
 ## Rods
 
-The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 291 rods. None of them has been tested in the real game yet.
+The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 291 rods. Only Rod Of The Depths has been tested in the real game so far.
 
 These rods have rules of their own, and the macro plays them. That was built from published descriptions, so it may fail in the real game:
 
@@ -76,6 +78,7 @@ These rods have rules of their own, and the macro plays them. That was built fro
 | "Click on the Roblox window" | Click on the game once. |
 | It does not cast | Hold the rod in your hand, stand by water, press F6. |
 | It does not press SHAKE | Settings, **How to press SHAKE**: try the other choices. |
+| The bar does not move in the reel | Settings, **Hold the bar with**: pick **Mouse**. |
 | The picture stays black | Settings, More settings: turn on **Slow screen capture**. |
 
 Settings and the log are in `%LOCALAPPDATA%\FischAutofish`. The app only uses the internet to look for a new version here on GitHub (you can turn that off) and for your own Discord webhook, if you give it one.
