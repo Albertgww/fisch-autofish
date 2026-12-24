@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, and version 3.1 caught 3 of 3 with the Flimsy Rod. The changes in 3.2 have been checked on pictures of the real game and in a simulated one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, versions 3.1 and 3.2 caught 32 of 32, and Pinion's Aria works too. The rod check in 3.3 reads the names right in the real game, but putting the wrong rod away has only been tried in a simulated one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -38,6 +38,12 @@ The macro lets go of everything when you pause, close it, or click on another wi
 
 **A safe first try:** open **Settings**, turn on **Only watch, press nothing**, press F6 and fish by hand. The red box should follow the bar and the pink line the fish.
 
+## The right rod
+
+The macro reads the names in the hotbar. If you hold another rod than the one you picked in the app, it puts that rod away and shows a red message in the middle of the screen. It casts nothing until the right rod is there. If the right rod is already in the hotbar, it takes it out itself.
+
+With **Other rod** picked, every rod is fine. If a name cannot be read, for example in a very small window, the macro uses the place from **Settings** and does not stop you.
+
 ## Away for hours
 
 - **It looks at the screen to find out what is going on.** It reads the hotbar, finds the rod you have chosen by its name, takes it out and sees whether it is in the hand. If nothing happens after a cast, it takes the rod out again and goes on. If the names cannot be read, **Place in the hotbar** in Settings counts.
@@ -57,9 +63,9 @@ It is made for any window size, full screen or in a window, on any monitor.
 
 ## Rods
 
-The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 293 rods. Only Rod Of The Depths and the Flimsy Rod have been tested in the real game so far.
+The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 293 rods. Only Rod Of The Depths, the Flimsy Rod and Pinion's Aria have been tested in the real game so far.
 
-These rods have rules of their own, and the macro plays them. That was built from published descriptions, so it may fail in the real game:
+These rods have rules of their own, and the macro plays them. That was built from published descriptions. Pinion's Aria is confirmed in the real game, the others may fail there:
 
 | Rod | What the macro does |
 |---|---|
@@ -78,6 +84,7 @@ These rods have rules of their own, and the macro plays them. That was built fro
 |---|---|
 | "Roblox window not found" | Open Roblox. It must be the normal Roblox player. |
 | "Click on the Roblox window" | Click on the game once. |
+| "You're holding the wrong rod" | Pick the rod you use in the app, or take out the rod you picked. |
 | It does not cast | Hold the rod in your hand, stand by water, press F6. |
 | It does not press SHAKE | Settings, **How to press SHAKE**: try the other choices. |
 | The bar does not move in the reel | Settings, **Hold the bar with**: pick **Mouse**. |
