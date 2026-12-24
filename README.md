@@ -1,39 +1,72 @@
 # Fisch Autofish
 
-A small Windows window that starts and stops an autofish macro for the Roblox game Fisch.
+A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses SHAKE, plays the reel and casts again.
+
+It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
+
+> **Version 2.0 is completely new, and it has only been tested against a simulated game so far, not in the real Fisch.** If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+>
+> Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
 ## Download
 
-Get **Fisch-Autofish.exe** from the [latest release](../../releases/latest). There is nothing to install, and it works on any Windows PC: the macro is inside the exe.
+Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**. There is nothing to install.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
 ## Use
 
-1. Open Roblox and join Fisch. Any screen size works, for example 1920 × 1080 or 2560 × 1440. Roblox can be full screen (F11) or in a window, on any monitor.
-2. Start Fisch Autofish.
-3. Press the start key (**F6** at first) in the game, or click **Start**. The Start button waits 3 s so you can click back into Roblox.
-4. Press the stop key (**F8** at first) or click **Stop** to stop.
+1. Open Fisch, hold your rod and stand by the water.
+2. Start Fisch Autofish and pick your rod. If it is not in the list, pick **Other rod**.
+3. Click on the Roblox window and press **F6**.
 
-The window shows the status, the run time and the fish caught in this run. Only one window can be open at a time.
+| Key | What it does |
+|---|---|
+| **F6** | Start or pause |
+| **F7** | Show or hide the overlay |
+| **F8** | Stop and close |
+
+On many laptops you must hold **Fn** for these keys. You can also click **Start** in the window and then click on Roblox.
+
+The macro lets go of the mouse when you pause, close it, or click on another window.
+
+**A safe first try:** open **Settings**, tick **Only watch, press nothing**, press F6 and fish by hand. The red box should follow the bar and the pink line the fish.
+
+## Tips
+
+- Point the camera at something dark and plain, and keep it still. White sky, snow and lightning are the hardest.
+- Turn off **Higher Brightness** and **Higher Saturation** in the settings of Fisch.
+- Use low graphics. A steady 60 FPS or more matters more than a nice picture.
+- Do not cover the reel with other windows, and do not move the mouse while it fishes.
 
 ## Screen size
 
-The macro was made on a 1920 × 1080 screen. On each start the app finds the Roblox window and fits the macro to its size and place. The status then shows what it found, for example **Running (Roblox 2560×1440, ×1.33)**.
+It is made for any window size, full screen or in a window, on any monitor.
 
-If the status says **No "Roblox" window found**, Roblox was minimised or closed when the run started. Open the game, then start again.
+## The overlay
 
-On a screen of another size the first few fish can take a moment longer, while the app works out how big Fisch draws its buttons there.
+It draws over the game what the macro looks at. Clicks go through it.
 
-## Change the keys
+- **Yellow or green box:** where it watches for the reel. Green means the reel was found.
+- **Blue frame:** where it looks for SHAKE. The pink ring is the button it found.
+- **Dashed box:** where it looks for the power bar while casting.
+- **During a reel:** a live copy of the reel with the bar in red and the fish in pink, and below it the plan for the next half second.
+- **The list on the right:** what every technique measures at that moment.
 
-On many laptops F6 and F8 change the volume or brightness unless you hold **Fn**, so nothing happens. Pick other keys:
+## Rods
 
-1. Click **Start key** or **Stop key** in the window.
-2. Press the key you want, for example Page Up or P. Esc cancels.
+The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 291 rods. None of them has been tested in the real game yet.
 
-The keys are saved and used next time too. Keys the macro presses itself (Space, E, the arrow Right) can't be picked, and Start and Stop can't share a key.
+These seven have their own rules and are **not supported yet**: Bellona's Waraxe, Dreambreaker, Lullaby, Remembrance, Silly Fun Happy Rod, Tranquility Rod and Verdant Oath.
 
-## Where the macro is kept
+## If something goes wrong
 
-On first start the exe copies its macro to `%APPDATA%\MacroSight\macros\m_dfd236`. A copy that an older version of the exe put there, and that was never changed, is replaced with the new one. Any other macro there is used as it is and never overwritten. The copy in the exe has no Discord messages.
+| Problem | Try this |
+|---|---|
+| "Roblox window not found" | Open Roblox. It must be the normal Roblox player. |
+| "Click on the Roblox window" | Click on the game once. |
+| "No cast seen three times" | Hold the rod in your hand, stand by water, press F6. |
+| It does not press SHAKE | Settings, Shake: try **Mouse click** or **Keyboard (UI navigation)**. |
+| The picture stays black | Settings: tick **Slow screen capture**. |
+
+Settings and the log are in `%LOCALAPPDATA%\FischAutofish`. Nothing is sent over the internet.
