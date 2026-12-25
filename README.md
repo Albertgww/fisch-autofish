@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, versions 3.1 to 3.5 caught 127 of 127, and Pinion's Aria works too. Putting the wrong rod away has only been tried in a simulated game. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 caught 23 of 23, and Pinion's Aria works too. Putting the wrong rod away has only been tried in a simulated game. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -14,7 +14,7 @@ Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
-**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once.
+**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. The same goes for 3.4, 3.5 and 3.6: the current version is 3.3 again, and the app does not go back to it by itself.
 
 ## Use
 
@@ -48,10 +48,7 @@ With **Other rod** picked, every rod is fine. If a name cannot be read, for exam
 
 - **It looks at the screen to find out what is going on.** It reads the hotbar, finds the rod you have chosen by its name, takes it out and sees whether it is in the hand. If nothing happens after a cast, it takes the rod out again and goes on. If the names cannot be read, **Place in the hotbar** in Settings counts.
 - **It reads the word SHAKE** before it clicks, so that it does not click on the hotbar or other texts. This uses the text recognition that Windows has built in, without the internet.
-- **Casting:** it holds the button for a set time, 0.65 seconds unless you change it: **Settings**, **More settings**, **Hold the cast**.
-- **Perfect casts (off by default):** turn it on in **Settings** and the macro watches the power bar and lets go at the top. It finds the bar from most camera positions. If the camera hides it, it uses the set time. A counter then also shows how many casts were perfect: right after a perfect cast the bar turns green. Casts where the bar could not be seen are counted on their own and do not change that share.
-- **Perfect catches:** a counter shows how many fish were caught without ever leaving the bar. With Pinion's Aria a catch without a missed note counts too.
-- **The numbers start again** when the macro has been paused for more than 5 minutes.
+- **Perfect casts:** it watches the power bar and lets go at the top. It finds the bar from most camera positions. If the camera hides it, it uses a fixed time.
 - **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended.
 - If Roblox loses the connection, the macro stops and tells you so. It does not join the game again.
 
