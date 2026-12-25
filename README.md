@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria works too. The changes in 3.8 have only been tried in a simulated game and on pictures of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria works too. The changes in 3.8 and 3.9 have only been tried in a simulated game, and on pictures and recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -14,7 +14,7 @@ Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
-**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Version 3.8 builds on 3.7, which is version 3.3 again.
+**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Versions 3.8 and 3.9 build on 3.7, which is version 3.3 again.
 
 ## Use
 
@@ -52,6 +52,10 @@ With **Other rod** picked, every rod is fine. If a name cannot be read, for exam
 - **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended. If you close the app before that, the message stays until you open the app again.
 - If Roblox loses the connection, the macro stops and tells you so. It does not join the game again.
 
+## What the settings do
+
+Every setting has a small **!** beside it. Click it to read what the setting does and when to change it.
+
 ## Tips
 
 - Turn off **Higher Brightness** and **Higher Saturation** in the settings of Fisch.
@@ -65,7 +69,7 @@ It is made for any window size, full screen or in a window, on any monitor.
 
 The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 293 rods. Only Rod Of The Depths, the Flimsy Rod and Pinion's Aria have been tested in the real game so far.
 
-These rods have rules of their own, and the macro plays them. That was built from published descriptions. Pinion's Aria is confirmed in the real game, the others may fail there:
+These rods have rules of their own, and the macro plays them. Most of that was built from published descriptions, and Black Fairy and Oppressor from recordings of real reels. Pinion's Aria is confirmed in the real game, the others may fail there:
 
 | Rod | What the macro does |
 |---|---|
@@ -75,6 +79,10 @@ These rods have rules of their own, and the macro plays them. That was built fro
 | Record Breaker | Presses the special action key when the marker is on the coloured part |
 | Verdant Oath | Keeps the fish on the green part of the bar. Often fails with the hardest fish |
 | Remembrance | Keeps the light fish on the bar and the dark one off it (only the Living mode) |
+| Black Fairy | Presses the special action key when the line of the Soul Judgement is in the middle. Knows the normal look and the skin Northern Truth |
+| Oppressor | Moves the bar to the white corners and parries while they glow. Knows the normal look |
+
+**Special action key:** Black Fairy, Oppressor and Record Breaker need it. Pick the same key in **Settings** as in the settings of Fisch. It is Shift in both, unless you changed it.
 
 **Not supported yet:** Bellona's Waraxe, Lullaby, Silly Fun Happy Rod and Tranquility Rod.
 
@@ -88,6 +96,7 @@ These rods have rules of their own, and the macro plays them. That was built fro
 | It does not cast | Hold the rod in your hand, stand by water, press F6. |
 | It does not press SHAKE | Settings, **How to press SHAKE**: try the other choices. |
 | The bar does not move in the reel | Settings, **Hold the bar with**: pick **Mouse**. |
+| Oppressor or Record Breaker: the bar is on the mark but nothing happens | Settings, **Special action key**: pick the key that you use in Fisch. |
 | The picture stays black | Settings, More settings: turn on **Slow screen capture**. |
 
 Settings and the log are in `%LOCALAPPDATA%\FischAutofish`. The app only uses the internet to look for a new version here on GitHub (you can turn that off) and for your own Discord webhook, if you give it one.
