@@ -48,7 +48,8 @@ With **Other rod** picked, every rod is fine. If a name cannot be read, for exam
 
 - **It looks at the screen to find out what is going on.** It reads the hotbar, finds the rod you have chosen by its name, takes it out and sees whether it is in the hand. If nothing happens after a cast, it takes the rod out again and goes on. If the names cannot be read, **Place in the hotbar** in Settings counts.
 - **It reads the word SHAKE** before it clicks, so that it does not click on the hotbar or other texts. This uses the text recognition that Windows has built in, without the internet.
-- **Perfect casts:** it watches the power bar and lets go at the top. It finds the bar from most camera positions. If the camera hides it, it uses a fixed time. A counter shows how many casts the game itself called perfect.
+- **Perfect casts:** it watches the power bar and lets go at the top. It finds the bar from most camera positions. If the camera hides it, it uses a fixed time. A counter shows how many casts were perfect: right after a perfect cast the bar turns green. Casts where the bar could not be seen are counted on their own and do not change that share.
+- **The numbers start again** when the macro has been paused for more than 5 minutes.
 - **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended.
 - If Roblox loses the connection, the macro stops and tells you so. It does not join the game again.
 
