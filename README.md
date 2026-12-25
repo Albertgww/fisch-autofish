@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria works too. Putting the wrong rod away has only been tried in a simulated game. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria works too. The changes in 3.8 have only been tried in a simulated game and on pictures of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -14,7 +14,7 @@ Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
-**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Version 3.7 is version 3.3 again: the changes from 3.4, 3.5 and 3.6 are taken out.
+**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Version 3.8 builds on 3.7, which is version 3.3 again.
 
 ## Use
 
@@ -27,7 +27,7 @@ The window then makes itself small. A box on the screen shows the state, the run
 | Key | What it does |
 |---|---|
 | **F6** | Start or pause |
-| **F7** | Change the drawings over the reel |
+| **F7** | Change the drawings over the reel. While it shakes, nothing is drawn |
 | **F8** | Stop and close |
 
 You can change these keys in **Settings**. On many laptops you must hold **Fn** for them.
@@ -40,7 +40,7 @@ The macro lets go of everything when you pause, close it, or click on another wi
 
 ## The right rod
 
-The macro reads the names in the hotbar. If you hold another rod than the one you picked in the app, it puts that rod away and shows a red message in the middle of the screen. It casts nothing until the right rod is there. If the right rod is already in the hotbar, it takes it out itself.
+The macro reads the names in the hotbar. If you hold another rod than the one you picked in the app, it puts that rod away and shows a red message in the middle of the screen. It casts nothing until the right rod is there. If the right rod is already in the hotbar, it takes it out itself. An enchant in front of the name, like **Insight** Rod Of The Depths, does not matter.
 
 With **Other rod** picked, every rod is fine. If a name cannot be read, for example in a very small window, the macro uses the place from **Settings** and does not stop you.
 
@@ -49,7 +49,7 @@ With **Other rod** picked, every rod is fine. If a name cannot be read, for exam
 - **It looks at the screen to find out what is going on.** It reads the hotbar, finds the rod you have chosen by its name, takes it out and sees whether it is in the hand. If nothing happens after a cast, it takes the rod out again and goes on. If the names cannot be read, **Place in the hotbar** in Settings counts.
 - **It reads the word SHAKE** before it clicks, so that it does not click on the hotbar or other texts. This uses the text recognition that Windows has built in, without the internet.
 - **Perfect casts:** it watches the power bar and lets go at the top. It finds the bar from most camera positions. If the camera hides it, it uses a fixed time.
-- **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended.
+- **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended. If you close the app before that, the message stays until you open the app again.
 - If Roblox loses the connection, the macro stops and tells you so. It does not join the game again.
 
 ## Tips
