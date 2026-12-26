@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria works too. The changes in 3.8 and 3.9 have only been tried in a simulated game, and on pictures and recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria, Black Fairy and Oppressor work too. What is new in 3.10, also the faster shaking, has not been tried in the real game yet. The rules of the other special rods have only been tried in a simulated game and on recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -14,7 +14,7 @@ Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
-**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Versions 3.8 and 3.9 build on 3.7, which is version 3.3 again.
+**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Versions 3.8 to 3.10 build on 3.7, which is version 3.3 again.
 
 ## Use
 
@@ -27,7 +27,7 @@ The window then makes itself small. A box on the screen shows the state, the run
 | Key | What it does |
 |---|---|
 | **F6** | Start or pause |
-| **F7** | Change the drawings over the reel. While it shakes, nothing is drawn |
+| **F7** | Change the drawings over the reel. While it shakes, only the full drawings show something: a frame around the place where SHAKE can appear |
 | **F8** | Stop and close |
 
 You can change these keys in **Settings**. On many laptops you must hold **Fn** for them.
@@ -47,7 +47,7 @@ With **Other rod** picked, every rod is fine. If a name cannot be read, for exam
 ## Away for hours
 
 - **It looks at the screen to find out what is going on.** It reads the hotbar, finds the rod you have chosen by its name, takes it out and sees whether it is in the hand. If nothing happens after a cast, it takes the rod out again and goes on. If the names cannot be read, **Place in the hotbar** in Settings counts.
-- **It reads the word SHAKE** before it clicks, so that it does not click on the hotbar or other texts. This uses the text recognition that Windows has built in, without the internet.
+- **It shakes as fast as the game allows.** SHAKE only appears in the middle part of the window, so the macro only looks there, and it knows the button by its picture. That takes a few thousandths of a second. The mouse is already on the next button when the game takes the next press, and the macro learns how short that pause can be. Only when no button is found there, it searches the whole window and reads the letters, so that it does not click on other texts.
 - **Perfect casts:** it watches the power bar and lets go at the top. It finds the bar from most camera positions. If the camera hides it, it uses a fixed time.
 - **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended. If you close the app before that, the message stays until you open the app again.
 - If Roblox loses the connection, the macro stops and tells you so. It does not join the game again.
@@ -67,24 +67,32 @@ It is made for any window size, full screen or in a window, on any monitor.
 
 ## Rods
 
-The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 293 rods. Only Rod Of The Depths, the Flimsy Rod and Pinion's Aria have been tested in the real game so far.
+The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 293 rods. Only Rod Of The Depths, the Flimsy Rod, Pinion's Aria, Black Fairy and Oppressor have been tested in the real game so far.
 
-These rods have rules of their own, and the macro plays them. Most of that was built from published descriptions, and Black Fairy and Oppressor from recordings of real reels. Pinion's Aria is confirmed in the real game, the others may fail there:
+These rods have rules of their own, and the macro plays them. Pinion's Aria, Black Fairy and Oppressor are confirmed in the real game. The others were tried on recordings of real reels and in a simulated game, and may still fail in the real one:
 
 | Rod | What the macro does |
 |---|---|
 | Pinion's Aria | Puts the bar under every falling note |
-| Dreambreaker | Turns its controls around from 40 % progress on |
+| Black Fairy | Presses the special action key when the line of the Soul Judgement is in the middle. Knows the normal look and the skins Northern Truth and Bitter Bass |
+| Oppressor | Moves the bar to the white corners and parries while they glow, and parries the ball again when it comes back. Knows the normal look and the skin Hook of the Lamb |
+| Dreambreaker | Turns its controls around from 40 % progress on, and back again below it |
 | Requiem | Presses and lets go on a steady beat while the fish is on the bar |
 | Record Breaker | Presses the special action key when the marker is on the coloured part |
 | Verdant Oath | Keeps the fish on the green part of the bar. Often fails with the hardest fish |
 | Remembrance | Keeps the light fish on the bar and the dark one off it (only the Living mode) |
-| Black Fairy | Presses the special action key when the line of the Soul Judgement is in the middle. Knows the normal look and the skin Northern Truth |
-| Oppressor | Moves the bar to the white corners and parries while they glow. Knows the normal look |
+| Lullaby | Clicks only while the metronome's hand is on a lit part |
+| Bellona's Waraxe | Plays both reels at once, one with each mouse button |
+| Tranquility Rod | Reads the four keys and presses each note when it arrives |
+| Noiseform | Moves the bar to the zone that fits the warning signs |
+| Ancient Idol Rod | Keeps the fish off the bar during Idol's Curse, and on it during Golden Blessing |
+| Stellarwave Melody | Holds the bar and clicks the twelve signs in the right order |
+| Halibut Harpoon | Covers the fish and the place of the harpoons with the bar at the same time |
+| MiguRod | Moves the bar off the "!" marks and presses Shift when the line is in the middle of the meter. Knows the normal look |
+| Splitbranch Twig | Clicks the rarer one of the two fish |
+| Silly Fun Happy Rod | Follows the reel when it spins, jumps about or fades |
 
 **Special action key:** Black Fairy, Oppressor and Record Breaker need it. Pick the same key in **Settings** as in the settings of Fisch. It is Shift in both, unless you changed it.
-
-**Not supported yet:** Bellona's Waraxe, Lullaby, Silly Fun Happy Rod and Tranquility Rod.
 
 ## If something goes wrong
 
