@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria, Black Fairy and Oppressor work too. What is new in 3.10 and 3.11, also the faster shaking and the new way to play Noiseform, has not been tried in the real game yet. The rules of the other special rods have only been tried in a simulated game and on recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria, Black Fairy and Oppressor work too. Noiseform caught 2 of 3 fish with version 3.11; what 3.12 changes for it has not been tried in the real game yet, and neither have the other new rods of 3.10. The rules of the other special rods have only been tried in a simulated game and on recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -14,7 +14,7 @@ Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
-**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Versions 3.8 to 3.11 build on 3.7, which is version 3.3 again.
+**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Versions 3.8 to 3.12 build on 3.7, which is version 3.3 again.
 
 ## Use
 
