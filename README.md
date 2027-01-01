@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria, Black Fairy, Oppressor and Noiseform work too. Noiseform caught 9 of 9 fish with version 3.14, in the new look that the game gave it on 2026-12-31. What is new in 3.15 (quicker SHAKE, the rod from the Equipment Bag) has only been tried on recordings and in a simulated game. The other new rods of 3.10 have not been tried there either. The rules of the other special rods have only been tried in a simulated game and on recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria, Black Fairy, Oppressor and Noiseform work too. Noiseform caught 9 of 9 fish with version 3.14, in the new look that the game gave it on 2026-12-31. Version 3.15 caught 102 of 102 fish in one session and equipped the chosen rod 4 of 4 times. The slider for the cast, new in 3.16, has only been tried on recordings and in a simulated game. The other new rods of 3.10 have not been tried there either. The rules of the other special rods have only been tried in a simulated game and on recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -14,7 +14,7 @@ Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
-**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Versions 3.8 to 3.15 build on 3.7, which is version 3.3 again.
+**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Versions 3.8 to 3.16 build on 3.7, which is version 3.3 again.
 
 ## Use
 
@@ -50,7 +50,7 @@ With **Other rod** picked, every rod is fine. If a name cannot be read, for exam
 
 - **It looks at the screen to find out what is going on.** It reads the hotbar, finds the rod you have chosen by its name, takes it out and sees whether it is in the hand. If nothing happens after a cast, it takes the rod out again and goes on. If the names cannot be read, **Place in the hotbar** in Settings counts.
 - **It shakes as fast as the game allows.** SHAKE only appears in the middle part of the window, so the macro only looks there, and it knows the button by its picture. That takes a few thousandths of a second. The mouse is already on the next button when the game takes the next press, and the macro learns how short that pause can be. Only when no button is found there, it searches the whole window and reads the letters, so that it does not click on other texts.
-- **Perfect casts:** it watches the power bar and lets go at the top. It finds the bar from most camera positions. If the camera hides it, it uses a fixed time.
+- **Casts as far as you like:** with **How far to cast** in Settings you choose the power of the cast, from 10 % to a perfect cast. The macro watches the power bar and lets go at that height. It finds the bar from most camera positions. If the camera hides it, the macro can only guess the time, so the distance varies. If no fish bites, the line may be on the ground: move the slider.
 - **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended. If you close the app before that, the message stays until you open the app again.
 - If Roblox loses the connection, the macro stops and tells you so. It does not join the game again.
 
