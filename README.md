@@ -40,7 +40,7 @@ The macro lets go of everything when you pause, close it, or click on another wi
 
 ## The right rod
 
-The macro reads the names in the hotbar and uses the rod that you picked in the app. If that rod is in the hotbar, it takes it out. If it is not, the macro opens the **Equipment Bag**, searches for the rod, equips it and closes the bag again. That takes about 6 seconds and moves your mouse. The bag can be in your hotbar or not. You can turn this off in **Settings**: **Equip the chosen rod by itself**.
+The macro reads the names in the hotbar and uses the rod that you picked in the app. If that rod is in the hotbar, it takes it out. If it is not, the macro opens the **Equipment Bag**, searches for the rod, equips it and closes the bag again. That takes about 6 seconds and moves your mouse. It works with both layouts of the bag: for the small tiles it changes to the large cards for a moment and then back again. The bag can be in your hotbar or not. You can turn this off in **Settings**: **Equip the chosen rod by itself**.
 
 If that does not work, for example because you do not own the rod, the macro puts the wrong rod away and shows a red message in the middle of the screen with the reason. It casts nothing until the right rod is there. An enchant in front of the name, like **Insight** Rod Of The Depths, does not matter.
 
