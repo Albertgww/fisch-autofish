@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria, Black Fairy and Oppressor work too. Noiseform caught 9 of 9 fish with version 3.14, in the new look that the game gave it on 2026-12-31. The other new rods of 3.10 have not been tried there either. The rules of the other special rods have only been tried in a simulated game and on recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria, Black Fairy, Oppressor and Noiseform work too. Noiseform caught 9 of 9 fish with version 3.14, in the new look that the game gave it on 2026-12-31. What is new in 3.15 (quicker SHAKE, the rod from the Equipment Bag) has only been tried on recordings and in a simulated game. The other new rods of 3.10 have not been tried there either. The rules of the other special rods have only been tried in a simulated game and on recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -14,7 +14,7 @@ Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
-**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Versions 3.8 to 3.14 build on 3.7, which is version 3.3 again.
+**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Versions 3.8 to 3.15 build on 3.7, which is version 3.3 again.
 
 ## Use
 
@@ -40,7 +40,9 @@ The macro lets go of everything when you pause, close it, or click on another wi
 
 ## The right rod
 
-The macro reads the names in the hotbar. If you hold another rod than the one you picked in the app, it puts that rod away and shows a red message in the middle of the screen. It casts nothing until the right rod is there. If the right rod is already in the hotbar, it takes it out itself. An enchant in front of the name, like **Insight** Rod Of The Depths, does not matter.
+The macro reads the names in the hotbar and uses the rod that you picked in the app. If that rod is in the hotbar, it takes it out. If it is not, the macro opens the **Equipment Bag**, searches for the rod, equips it and closes the bag again. That takes about 6 seconds and moves your mouse. The bag can be in your hotbar or not. You can turn this off in **Settings**: **Equip the chosen rod by itself**.
+
+If that does not work, for example because you do not own the rod, the macro puts the wrong rod away and shows a red message in the middle of the screen with the reason. It casts nothing until the right rod is there. An enchant in front of the name, like **Insight** Rod Of The Depths, does not matter.
 
 With **Other rod** picked, every rod is fine. If a name cannot be read, for example in a very small window, the macro uses the place from **Settings** and does not stop you.
 
@@ -67,9 +69,9 @@ It is made for any window size, full screen or in a window, on any monitor.
 
 ## Rods
 
-The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 293 rods. Only Rod Of The Depths, the Flimsy Rod, Pinion's Aria, Black Fairy and Oppressor have been tested in the real game so far.
+The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 293 rods. Only Rod Of The Depths, the Flimsy Rod, Pinion's Aria, Black Fairy, Oppressor and Noiseform have been tested in the real game so far.
 
-These rods have rules of their own, and the macro plays them. Pinion's Aria, Black Fairy and Oppressor are confirmed in the real game. The others were tried on recordings of real reels and in a simulated game, and may still fail in the real one:
+These rods have rules of their own, and the macro plays them. Pinion's Aria, Black Fairy, Oppressor and Noiseform are confirmed in the real game. The others were tried on recordings of real reels and in a simulated game, and may still fail in the real one:
 
 | Rod | What the macro does |
 |---|---|
