@@ -4,7 +4,7 @@ A Windows macro that fishes for you in the Roblox game Fisch: it casts, presses 
 
 It only looks at the screen and sends normal mouse and keyboard input. It does not read or change Roblox itself.
 
-> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria, Black Fairy, Oppressor and Noiseform work too. Noiseform caught 9 of 9 fish with version 3.14, in the new look that the game gave it on 2026-12-31. Version 3.15 caught 102 of 102 fish in one session and equipped the chosen rod 4 of 4 times. The slider for the cast, new in 3.16, has only been tried on recordings and in a simulated game. The other new rods of 3.10 have not been tried there either. The rules of the other special rods have only been tried in a simulated game and on recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
+> **Tested in the real game only for a short while:** version 3.0 caught 6 of 7 fish with Rod Of The Depths, version 3.3 (the same macro as 3.7) caught 23 of 23, and Pinion's Aria, Black Fairy, Oppressor, Noiseform and Bellona's Waraxe work too. Noiseform caught 9 of 9 fish with version 3.14, in the new look that the game gave it on 2026-12-31. Version 3.15 caught 102 of 102 fish in one session and equipped the chosen rod 4 of 4 times. The slider for the cast, new in 3.16, did not work well in the real game: the macro often took letters of the chat for the power bar. Version 3.17 fixes that. It finds the right bar in all recordings of the real game, but has not been tried live there yet. The other new rods of 3.10 have not been tried there either. The rules of the other special rods have only been tried in a simulated game and on recordings of the real one. If it does not work for you, [version 1.3](../../releases/tag/v1.3) is still there.
 >
 > Macros can be against the rules of Roblox or of Fisch. You use it at your own risk.
 
@@ -14,7 +14,7 @@ Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
-**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, download this one by hand once. Versions 3.8 to 3.16 build on 3.7, which is version 3.3 again.
+**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, or if your app never offers an update, download this one by hand once and replace the old file. On some PCs, versions before 3.17 could not make a safe connection to GitHub. Versions 3.8 to 3.17 build on 3.7, which is version 3.3 again.
 
 ## Use
 
@@ -32,11 +32,11 @@ The window then makes itself small. A box on the screen shows the state, the run
 
 You can change these keys in **Settings**. On many laptops you must hold **Fn** for them.
 
-The macro casts with the mouse and holds the bar in the reel with **Space**. If the game does not react to Space, it goes on with the mouse. You can also pick the mouse yourself: **Settings**, **Hold the bar with**.
+The macro casts with the mouse and holds the bar in the reel with **Space**. If the game does not react to Space, it goes on with the mouse. You can also pick the mouse yourself: **Settings**, **More settings**, **Hold the bar with**.
 
 The macro lets go of everything when you pause, close it, or click on another window.
 
-**A safe first try:** open **Settings**, turn on **Only watch, press nothing**, press F6 and fish by hand. The red box should follow the bar and the pink line the fish.
+**A safe first try:** open **Settings**, **More settings**, turn on **Only watch, press nothing**, press F6 and fish by hand. The red box should follow the bar and the pink line the fish.
 
 ## The right rod
 
@@ -48,7 +48,7 @@ With **Other rod** picked, every rod is fine. If a name cannot be read, for exam
 
 ## Away for hours
 
-- **It looks at the screen to find out what is going on.** It reads the hotbar, finds the rod you have chosen by its name, takes it out and sees whether it is in the hand. If nothing happens after a cast, it takes the rod out again and goes on. If the names cannot be read, **Place in the hotbar** in Settings counts.
+- **It looks at the screen to find out what is going on.** It reads the hotbar, finds the rod you have chosen by its name, takes it out and sees whether it is in the hand. If nothing happens after a cast, it takes the rod out again and goes on. If the names cannot be read, **Place in the hotbar** counts (Settings, More settings).
 - **It shakes as fast as the game allows.** SHAKE only appears in the middle part of the window, so the macro only looks there, and it knows the button by its picture. That takes a few thousandths of a second. The mouse is already on the next button when the game takes the next press, and the macro learns how short that pause can be. Only when no button is found there, it searches the whole window and reads the letters, so that it does not click on other texts.
 - **Casts as far as you like:** with **How far to cast** in Settings you choose the power of the cast, from 10 % to a perfect cast. The macro watches the power bar and lets go at that height. It finds the bar from most camera positions. If the camera hides it, the macro can only guess the time, so the distance varies. If no fish bites, the line may be on the ground: move the slider.
 - **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended. If you close the app before that, the message stays until you open the app again.
@@ -69,9 +69,9 @@ It is made for any window size, full screen or in a window, on any monitor.
 
 ## Rods
 
-The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 293 rods. Only Rod Of The Depths, the Flimsy Rod, Pinion's Aria, Black Fairy, Oppressor and Noiseform have been tested in the real game so far.
+The macro measures how the bar moves and remembers it for each rod, so the first reel with a new rod can be worse than later ones. The list has 293 rods. Only Rod Of The Depths, the Flimsy Rod, Pinion's Aria, Black Fairy, Oppressor, Noiseform and Bellona's Waraxe have been tested in the real game so far.
 
-These rods have rules of their own, and the macro plays them. Pinion's Aria, Black Fairy, Oppressor and Noiseform are confirmed in the real game. The others were tried on recordings of real reels and in a simulated game, and may still fail in the real one:
+These rods have rules of their own, and the macro plays them. Pinion's Aria, Black Fairy, Oppressor, Noiseform and Bellona's Waraxe are confirmed in the real game. The others were tried on recordings of real reels and in a simulated game, and may still fail in the real one:
 
 | Rod | What the macro does |
 |---|---|
@@ -94,7 +94,7 @@ These rods have rules of their own, and the macro plays them. Pinion's Aria, Bla
 | Splitbranch Twig | Clicks the rarer one of the two fish |
 | Silly Fun Happy Rod | Follows the reel when it spins, jumps about or fades |
 
-**Special action key:** Black Fairy, Oppressor and Record Breaker need it. Pick the same key in **Settings** as in the settings of Fisch. It is Shift in both, unless you changed it.
+**Special action key:** Black Fairy, Oppressor and Record Breaker need it. When you have picked one of them, this setting appears in **Settings**. Pick the same key as in the settings of Fisch. It is Shift in both, unless you changed it.
 
 ## If something goes wrong
 
@@ -104,8 +104,8 @@ These rods have rules of their own, and the macro plays them. Pinion's Aria, Bla
 | "Click on the Roblox window" | Click on the game once. |
 | "You're holding the wrong rod" | Pick the rod you use in the app, or take out the rod you picked. |
 | It does not cast | Hold the rod in your hand, stand by water, press F6. |
-| It does not press SHAKE | Settings, **How to press SHAKE**: try the other choices. |
-| The bar does not move in the reel | Settings, **Hold the bar with**: pick **Mouse**. |
+| It does not press SHAKE | Settings, **How to press SHAKE**: pick **Mouse**. |
+| The bar does not move in the reel | Settings, More settings, **Hold the bar with**: pick **Mouse**. |
 | Oppressor or Record Breaker: the bar is on the mark but nothing happens | Settings, **Special action key**: pick the key that you use in Fisch. |
 | The picture stays black | Settings, More settings: turn on **Slow screen capture**. |
 
