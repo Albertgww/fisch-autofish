@@ -54,7 +54,26 @@ With **Other rod** picked, every rod is fine. If a name cannot be read, for exam
 - **It shakes as fast as the game allows.** SHAKE only appears in the middle part of the window, so the macro only looks there, and it knows the button by its picture. That takes a few thousandths of a second. The mouse is already on the next button when the game takes the next press, and the macro learns how short that pause can be. Only when no button is found there, it searches the whole window and reads the letters, so that it does not click on other texts.
 - **Casts as far as you like:** with **How far to cast** in Settings you choose the power of the cast, from 10 % to a perfect cast. The macro watches the power bar and lets go at that height. It finds the bar from most camera positions. If the camera hides it, the macro can only guess the time, so the distance varies. If no fish bites, the line may be on the ground: move the slider.
 - **Discord:** paste the address of your own webhook in Settings. You get one message that updates itself, and that deletes itself 10 minutes after the macro has ended. If you close the app before that, the message stays until you open the app again.
-- If Roblox loses the connection, the macro stops and tells you so. It does not join the game again.
+- If Roblox loses the connection, the macro stops and tells you so. If you want, it joins the game again and walks back, see below.
+
+## Joining again after a disconnect
+
+This is new in 3.20, **off by default, and not tried after a real disconnect yet**. It is in **Settings**, **After a disconnect**.
+
+1. Stand at your spawn point and press **Record the way back**. Walk to your fishing spot and press **F6** there.
+2. Go back to the spawn point and press **Replay it as a test**. You should end up at your spot.
+3. Turn on **Join again and walk back**.
+4. Put in your Discord webhook and your Discord user ID. Then you get a message that calls you, with a picture of the game.
+
+After a lost connection the macro presses **Reconnect**, waits until the hotbar is back, walks your way, takes the rod and fishes on. Your numbers go on.
+
+- **It does not check where you stand.** If the walk goes wrong, it casts at the wrong place until you look at the picture.
+- **It never joins again after a kick or a ban.** It only answers the error codes of a lost connection. Any other code, or a message that it cannot read, ends the macro and calls you.
+- If the game does not load within 3 minutes, or the connection is lost more than 5 times in an hour, it stops and calls you.
+- F6 and F8 stop it at any time.
+- The walk is saved only on your PC: your walking keys, the camera and the times, nothing else that you type. Record it again when your spawn point, your speed or the camera speed changes.
+
+**To try it without a disconnect**, stand at your spawn point and press **Start the practice**. A pretend message lies over the game, and the macro does the rest for real. **Kicked** shows that it stops, **Stuck** is a game that never loads.
 
 ## What the settings do
 
@@ -113,7 +132,7 @@ These rods have rules of their own, and the macro plays them. Pinion's Aria, Bla
 | The app never offers an update | If the first page does not show your version at the bottom, your app is older than 3.19: download it by hand once. If it says that it could not look for updates, click on that line to see why. |
 | The picture stays black | Settings, More settings: turn on **Slow screen capture**. |
 
-Settings and the log are in `%LOCALAPPDATA%\FischAutofish`. The app only uses the internet to look for a new version here on GitHub (you can turn that off) and for your own Discord webhook, if you give it one.
+Settings and the log are in `%LOCALAPPDATA%\FischAutofish`. The app only uses the internet to look for a new version here on GitHub (you can turn that off) and for your own Discord webhook, if you give it one. The picture of the game goes only to that webhook.
 
 ## Credits
 
