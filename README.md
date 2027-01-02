@@ -14,7 +14,9 @@ Get **[Fisch-Autofish.exe](../../releases/latest/download/Fisch-Autofish.exe)**.
 
 Windows may warn that the app is from an unknown publisher, because the exe is not signed. Click **More info**, then **Run anyway**.
 
-**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. If you have version 2.0 or older, or if your app never offers an update, download this one by hand once and replace the old file. On some PCs, versions before 3.17 could not make a safe connection to GitHub. Versions 3.8 to 3.17 build on 3.7, which is version 3.3 again.
+**Updates:** from version 3.0 on, the app tells you when there is a new version and can update itself. The bottom of the first page always shows your version and whether a newer one is ready. Click on it to look right away. While the macro runs, the box on the screen says it too.
+
+**Your app never offers an update?** Then download this version by hand once and replace the old file. On some PCs, versions 3.0 to 3.16 cannot make a safe connection to GitHub and say nothing about it, and version 2.0 and older never look. After that, the app tells you about every new version.
 
 ## Use
 
@@ -84,6 +86,7 @@ These rods have rules of their own, and the macro plays them. Pinion's Aria, Bla
 | Verdant Oath | Keeps the fish on the green part of the bar. Often fails with the hardest fish |
 | Remembrance | Keeps the light fish on the bar and the dark one off it (only the Living mode) |
 | Lullaby | Clicks only while the metronome's hand is on a lit part |
+| Apollo's Sunshot | Reads its see-through bar by the charge meter above it, and lets go at the right moment when the meter is full |
 | Bellona's Waraxe | Plays both reels at once, one with each mouse button |
 | Tranquility Rod | Reads the four keys and presses each note when it arrives |
 | Noiseform | Moves the bar to the zone that fits the warning signs |
@@ -107,6 +110,7 @@ These rods have rules of their own, and the macro plays them. Pinion's Aria, Bla
 | It does not press SHAKE | Settings, **How to press SHAKE**: pick **Mouse**. |
 | The bar does not move in the reel | Settings, More settings, **Hold the bar with**: pick **Mouse**. |
 | Oppressor or Record Breaker: the bar is on the mark but nothing happens | Settings, **Special action key**: pick the key that you use in Fisch. |
+| The app never offers an update | If the first page does not show your version at the bottom, your app is older than 3.19: download it by hand once. If it says that it could not look for updates, click on that line to see why. |
 | The picture stays black | Settings, More settings: turn on **Slow screen capture**. |
 
 Settings and the log are in `%LOCALAPPDATA%\FischAutofish`. The app only uses the internet to look for a new version here on GitHub (you can turn that off) and for your own Discord webhook, if you give it one.
