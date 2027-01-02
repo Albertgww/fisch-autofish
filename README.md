@@ -58,22 +58,19 @@ With **Other rod** picked, every rod is fine. If a name cannot be read, for exam
 
 ## Joining again after a disconnect
 
-This is new in 3.20, **off by default, and not tried after a real disconnect yet**. It is in **Settings**, **After a disconnect**.
+This is **off by default, and not tried after a real disconnect yet**. It is on the first page of the app, at the bottom: a switch and two buttons.
 
-1. Stand at your spawn point and press **Record the way back**. Walk to your fishing spot and press **F6** there.
-2. Go back to the spawn point and press **Replay it as a test**. You should end up at your spot.
-3. Turn on **Join again and walk back**.
-4. Put in your Discord webhook and your Discord user ID. Then you get a message that calls you, with a picture of the game.
+1. **Record walk:** stand at your spawn point and press it. Walk to your fishing spot and press **F6** there. A click on the app ends it too. The card then says "Walk saved".
+2. **Test:** go back to your spawn point and press it. A pretend disconnect lies over the game, and the macro does the rest for real: it clicks Reconnect, walks, takes the rod and fishes. Your connection is not touched.
+3. **The switch:** if the test was right, turn it on. After a real disconnect the macro then does the same, and your numbers go on.
 
-After a lost connection the macro presses **Reconnect**, waits until the hotbar is back, walks your way, takes the rod and fishes on. Your numbers go on.
+**Discord can call you:** put your webhook and your Discord user ID in **Settings**. When the macro is back, or when it had to stop, you get a new message that mentions you, with a picture of the game.
 
 - **It does not check where you stand.** If the walk goes wrong, it casts at the wrong place until you look at the picture.
 - **It never joins again after a kick or a ban.** It only answers the error codes of a lost connection. Any other code, or a message that it cannot read, ends the macro and calls you.
 - If the game does not load within 3 minutes, or the connection is lost more than 5 times in an hour, it stops and calls you.
 - F6 and F8 stop it at any time.
 - The walk is saved only on your PC: your walking keys, the camera and the times, nothing else that you type. Record it again when your spawn point, your speed or the camera speed changes.
-
-**To try it without a disconnect**, stand at your spawn point and press **Start the practice**. A pretend message lies over the game, and the macro does the rest for real. **Kicked** shows that it stops, **Stuck** is a game that never loads.
 
 ## What the settings do
 
